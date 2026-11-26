@@ -1,0 +1,22 @@
+// INT16 calibration from the benign validation split.
+parameter layer_scale_t SCALE_GCN1_AGG = '{m0: 16'd48511, shift: 6'd30};
+parameter layer_scale_t SCALE_GCN2_AGG = '{m0: 16'd34059, shift: 6'd30};
+parameter layer_scale_t SCALE_POOL = '{m0: 16'd63162, shift: 6'd21};
+parameter layer_scale_t SCALE_GCN1_LIN = '{m0: 16'd56804, shift: 6'd31};
+parameter layer_scale_t SCALE_GCN2_LIN = '{m0: 16'd65332, shift: 6'd33};
+parameter layer_scale_t SCALE_LATENT = '{m0: 16'd60472, shift: 6'd33};
+parameter layer_scale_t SCALE_DEC1 = '{m0: 16'd51089, shift: 6'd31};
+parameter layer_scale_t SCALE_DEC2 = '{m0: 16'd61896, shift: 6'd32};
+parameter layer_scale_t SCALE_DISC1 = '{m0: 16'd52792, shift: 6'd32};
+parameter layer_scale_t SCALE_DISC2 = '{m0: 16'd62403, shift: 6'd32};
+parameter layer_scale_t SCALE_DISC3 = '{m0: 16'd46750, shift: 6'd33};
+parameter logic signed [48:0] MEDIAN_REC_RAW = 49'sd35912224886;
+parameter logic [31:0] W_INV_SCALE_REC_M = 32'd44678;
+parameter logic [5:0] W_INV_SCALE_REC_SHIFT = 6'd33;
+parameter logic signed [40:0] MEDIAN_CDIST_RAW = 41'sd2299577419;
+parameter logic [31:0] W_INV_SCALE_CDIST_M = 32'd37903;
+parameter logic [5:0] W_INV_SCALE_CDIST_SHIFT = 6'd31;
+parameter logic signed [16:0] MEDIAN_DISC_RAW = 17'sd47505;
+parameter logic [31:0] W_INV_SCALE_DISC_M = 32'd64779;
+parameter logic [5:0] W_INV_SCALE_DISC_SHIFT = 6'd16;
+parameter logic signed [SCORE_W-1:0] DEFAULT_THRESHOLD_Q16_16 = 32'sd146330;
